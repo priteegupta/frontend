@@ -11,7 +11,7 @@ export default function Header() {
       const scrollPercentage = (scrollPosition / pageHeight) * 100;
       
       // Change bckground when scrolled to 50% of page height
-      setIsScrolled(scrollPercentage >= 50);
+      setIsScrolled(scrollPercentage >= 10);
     };
 
     // Addingg scroll event listener

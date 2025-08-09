@@ -33,7 +33,7 @@ export default function Doctors() {
     <div className="doctors-page">
       <Header />
       
-      <div className="doctors-header">
+      {/* <div className="doctors-header">
         <div className="search-bar-compact">
           <input 
             type="text" 
@@ -49,7 +49,7 @@ export default function Doctors() {
           />
           <button className="search-btn">Search</button>
         </div>
-      </div>
+      </div> */}
 
       <FilterSection onFilterChange={handleFilterChange} />
       
